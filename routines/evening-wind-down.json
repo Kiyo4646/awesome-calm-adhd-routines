@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "Evening Wind-Down",
+  "i": "moon",
+  "d": "evening",
+  "s": [
+    {
+      "t": "Dim lights",
+      "i": "moon",
+      "s": 60
+    },
+    {
+      "t": "Plug phone away",
+      "i": "smartphone",
+      "s": 60
+    },
+    {
+      "t": "Tidy 1 surface",
+      "i": "leaf",
+      "s": 180
+    },
+    {
+      "t": "Quick tomorrow note",
+      "i": "pen",
+      "s": 120
+    },
+    {
+      "t": "Read / rest eyes",
+      "i": "book",
+      "s": 300
+    }
+  ]
+}

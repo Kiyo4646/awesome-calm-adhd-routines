@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "Post-Work Shutdown",
+  "i": "compass",
+  "d": "evening",
+  "s": [
+    {
+      "t": "Close work tabs",
+      "i": "check",
+      "s": 60
+    },
+    {
+      "t": "Note tomorrow first step",
+      "i": "pen",
+      "s": 120
+    },
+    {
+      "t": "Wash face & hands",
+      "i": "droplets",
+      "s": 60
+    },
+    {
+      "t": "Change into comfy clothes",
+      "i": "smile",
+      "s": 120
+    },
+    {
+      "t": "5-min screen-free walk",
+      "i": "footsteps",
+      "s": 300
+    }
+  ]
+}

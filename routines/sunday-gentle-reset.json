@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "Sunday Gentle Reset",
+  "i": "leaf",
+  "d": "custom",
+  "s": [
+    {
+      "t": "Clear 1 bag or chair",
+      "i": "leaf",
+      "s": 180
+    },
+    {
+      "t": "Trash & dishes sweep",
+      "i": "check",
+      "s": 300
+    },
+    {
+      "t": "Check week calendar",
+      "i": "clock",
+      "s": 180
+    },
+    {
+      "t": "Pick 3 week priorities",
+      "i": "pen",
+      "s": 180
+    },
+    {
+      "t": "Make a warm drink",
+      "i": "coffee",
+      "s": 180
+    }
+  ]
+}

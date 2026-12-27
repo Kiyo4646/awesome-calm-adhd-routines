@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "t": "Running-Late Emergency",
+  "i": "clock",
+  "d": "morning",
+  "s": [
+    {
+      "t": "Water + meds",
+      "i": "droplets",
+      "s": 30
+    },
+    {
+      "t": "Brush teeth",
+      "i": "sparkles",
+      "s": 60
+    },
+    {
+      "t": "Keys, wallet, phone, bag",
+      "i": "check",
+      "s": 45
+    },
+    {
+      "t": "1 calm exhale out the door",
+      "i": "wind",
+      "s": 45
+    }
+  ]
+}

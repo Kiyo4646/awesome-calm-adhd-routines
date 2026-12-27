@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "t": "Bad-Brain-Day Minimum",
+  "i": "heart",
+  "d": "custom",
+  "s": [
+    {
+      "t": "Drink 3 sips of water",
+      "i": "droplets",
+      "s": 30
+    },
+    {
+      "t": "Open one window",
+      "i": "wind",
+      "s": 30
+    },
+    {
+      "t": "Brush teeth or rinse",
+      "i": "sparkles",
+      "s": 90
+    },
+    {
+      "t": "Eat 1 simple bite",
+      "i": "coffee",
+      "s": 120
+    }
+  ]
+}

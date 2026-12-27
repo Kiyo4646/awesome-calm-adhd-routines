@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "Deep Work Warmup",
+  "i": "compass",
+  "d": "custom",
+  "s": [
+    {
+      "t": "Mute notifications",
+      "i": "smartphone",
+      "s": 30
+    },
+    {
+      "t": "Close unrelated browser tabs",
+      "i": "check",
+      "s": 60
+    },
+    {
+      "t": "Write exact done condition",
+      "i": "pen",
+      "s": 90
+    },
+    {
+      "t": "Fill water / tea",
+      "i": "coffee",
+      "s": 60
+    },
+    {
+      "t": "Set single timer & begin",
+      "i": "clock",
+      "s": 60
+    }
+  ]
+}

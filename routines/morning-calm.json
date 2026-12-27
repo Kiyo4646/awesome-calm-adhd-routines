@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "Morning Calm",
+  "i": "sun",
+  "d": "morning",
+  "s": [
+    {
+      "t": "Hydrate",
+      "i": "droplets",
+      "s": 60
+    },
+    {
+      "t": "Open curtains / light",
+      "i": "sun",
+      "s": 120
+    },
+    {
+      "t": "Slow stretch",
+      "i": "sparkles",
+      "s": 180
+    },
+    {
+      "t": "Write top 1 priority",
+      "i": "pen",
+      "s": 120
+    },
+    {
+      "t": "Deep breaths",
+      "i": "wind",
+      "s": 60
+    }
+  ]
+}

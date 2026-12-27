@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "t": "ADHD Focus Ignition",
+  "i": "flame",
+  "d": "custom",
+  "s": [
+    {
+      "t": "Phone face-down across room",
+      "i": "smartphone",
+      "s": 30
+    },
+    {
+      "t": "Water on desk",
+      "i": "droplets",
+      "s": 60
+    },
+    {
+      "t": "Write 1 tiny first step",
+      "i": "pen",
+      "s": 90
+    },
+    {
+      "t": "3 slow exhales",
+      "i": "wind",
+      "s": 60
+    },
+    {
+      "t": "Start task for 2 min",
+      "i": "clock",
+      "s": 120
+    }
+  ]
+}
